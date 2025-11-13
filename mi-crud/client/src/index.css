@@ -1,0 +1,24 @@
+/* 🎨 Estilos globales para toda la app */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffdbf8, #fffadc, #e3f2ff, #fbe7ff);
+  background-size: 400% 400%;
+  color: #333;
+}
+
+/* 💫 Animación del fondo para que cambie de colores */
+@keyframes gradientAnimation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
